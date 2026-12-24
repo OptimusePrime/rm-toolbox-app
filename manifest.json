@@ -1,0 +1,8 @@
+{
+    "name": "Toolbox",
+    "loadsBackend": true,
+    "entry": "/ui/main.qml",
+    "id": "rm-toolbox-app",
+    "supportsScaling": false,
+    "canHaveMultipleFrontends": true
+}
